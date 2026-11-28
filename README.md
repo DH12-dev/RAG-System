@@ -36,6 +36,41 @@ RAG/
 └── README.md            # Project documentation
 ```
 
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+cd YOUR-REPOSITORY
+```
+
+### 2. Install UV
+
+```bash
+pip install uv
+```
+
+### 3. Install project dependencies
+
+```bash
+uv sync
+```
+
+### 4. Install Ollama
+
+Download and install Ollama from:
+
+[https://ollama.com/](https://ollama.com/)
+
+### 5. Download the required model
+
+```bash
+ollama pull llama3.2
+```
+
+*Replace the model name with the model configured in your project.*
+
 ## Usage
 
 1. Add your documents to the `docs/` folder.
@@ -51,4 +86,3 @@ RAG/
 3. **Retrieval:** Find relevant chunks based on the user's query.
 4. **Augmentation:** Provide retrieved information to the LLM as context.
 5. **Generation:** Generate an answer using the provided context.
-
